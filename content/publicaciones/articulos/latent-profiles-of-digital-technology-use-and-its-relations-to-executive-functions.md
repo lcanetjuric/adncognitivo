@@ -11,6 +11,7 @@ autores:
   - Vernucci, S.
   - Canet Juric, L.
 revista: Child Neuropsychology
+descripcion: En prensa. Aceptado para publicación en Child Neuropsychology (13/7/2026).
 tema:
   - Funciones ejecutivas
 integrantes:
